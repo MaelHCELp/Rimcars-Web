@@ -185,7 +185,6 @@ p {
     gap: 0.75rem;
 }
 
-.btn-theme,
 .menu-toggle {
     background: rgba(255, 255, 255, 0.1);
     border: 1px solid rgba(255, 255, 255, 0.2);
@@ -196,6 +195,21 @@ p {
     font-size: 1.1rem;
     user-select: none;
     transition: background 0.3s ease;
+}
+
+.btn-theme {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    width: 50px;
+    height: 50px;
+    padding: 0;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    line-height: 1;
+    flex-shrink: 0;
 }
 
 .btn-theme:hover,
@@ -213,7 +227,7 @@ p {
     gap: 1.5rem;
 }
 
-.btn-nav {
+.btn-nav{
     color: #e2e8f0;
     text-decoration: none;
     font-weight: 500;
@@ -224,6 +238,23 @@ p {
 .btn-nav:hover {
     color: var(--logo-azul-claro);
 }
+.download-btn {
+    color: #e2e8f0;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 0.45rem 1rem;
+    border-radius: 6px;
+    justify-content: center;
+    gap: 1rem;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.download-btn:hover{
+    background-color: var(--azul-principal);
+    transform: scale(1.05);
+}
 
 /* ==========================================================================
    5. CARRUSEL HERO
@@ -233,7 +264,7 @@ p {
     width: 100%;
     height: 85vh;
     min-height: 500px;
-    margin-top: 72px;
+    margin-top: 53px;
     padding: 0;
     overflow: hidden;
     border-bottom: none;
@@ -448,6 +479,7 @@ p {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
     gap: 1.75rem;
+    align-items: start; /* cada tarjeta mantiene su propia altura: al expandir una, las demás no se estiran */
 }
 
 .producto-card {
@@ -638,15 +670,16 @@ p {
 .maps{
     overflow: hidden;
     border-radius: var(--radio);
-    border: var(--border-color);
+    border: 1px solid var(--border-color);
     width: 100%;
     margin: 12px 0 15px;
-    height: 200px;
-
+    height: 250px;
+    position: relative;
 }
 .maps iframe{
+    display: block;
     width: 100%;
-    height: auto;
+    height: 100%;
     border: 0;
 }
 
@@ -742,6 +775,28 @@ p {
 
 .footer-socials a:hover {
     background: var(--azul-principal);
+}
+
+.footer-support {
+    max-width: 1200px;
+    margin: 2rem auto 0 auto;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: center;
+}
+
+.footer-support .download-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--azul-principal);
+    color: #ffffff;
+    padding: 0.6rem 1.4rem;
+}
+
+.footer-support .download-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
 }
 
 .footer-bottom {
